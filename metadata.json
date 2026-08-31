@@ -1,0 +1,6 @@
+{
+  "name": "FlowPilot — Autonomous AI Workflow Agent",
+  "description": "FlowPilot — Autonomous AI Workflow Agent powered by Gemini, Google ADK architecture, Pub/Sub async execution, Firestore state, and Cloud Run.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
